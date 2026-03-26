@@ -1,0 +1,72 @@
+body {
+    margin: 0;
+    font-family:Arial sans-serif;
+    background: linear-gradient(to bottom, #020024, #090979, #000);
+    color: white;
+}
+
+header {
+    text-align:center;
+    padding: 20px;
+}
+
+h1 {
+    font-size:2.5em;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+.subtitle {
+    font-family:italic;
+    font-size:1.1em;
+}
+
+main {
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+.planet-table {
+    width:95%;
+    border-collapse: collapse;
+    background-color: rgba(255,255,255,0.05);
+    box-shadow:0 0 15px rgba(255,255,255,0.2)
+}
+
+.planet-table th,
+.planet-table td {
+    border: 1px solid white;
+    padding: 10px;
+    text-align:center;
+}
+
+.planet-table th {
+    background-color: #1a1a40;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.planet-table tr:nth-child(even) {
+    background-color:rgba(255,255,255,0.2);
+}
+
+.planet-table tr:hover {
+    background-color:rgba(255,255,255,0.2);
+    transition:0.3s;
+}
+
+img {
+    width:60px;
+    height:60px;
+    border-radius:50%;
+}
+
+td {
+    font-size:14px;
+}
+
+table {
+    border-radius: 10px;
+    overflow:hidden;
+}
